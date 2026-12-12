@@ -1,0 +1,37 @@
+name: Build exe
+
+on:
+  push:
+    branches: [main]
+    paths: ["macro_strafe.py", ".github/workflows/build.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build
+        run: |
+          pip install pyinstaller
+          pyinstaller --onefile --windowed --name "Macro Strafe ZQSD" macro_strafe.py
+
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Macro Strafe ZQSD
+          target_commitish: ${{ github.sha }}
+          make_latest: true
+          body: |
+            Télécharge **Macro.Strafe.ZQSD.exe** ci-dessous et lance-le.
+            Compilé automatiquement depuis le commit ${{ github.sha }}.
+          files: dist/Macro Strafe ZQSD.exe

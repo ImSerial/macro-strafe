@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1029"/>
+      <stop offset="1" stop-color="#0d0915"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#8b45f0" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b45f0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="900" height="260" rx="18" fill="url(#grid)"/>
+  <ellipse cx="450" cy="115" rx="380" ry="130" fill="url(#glow)"/>
+  <g font-family="'Segoe UI Black','Arial Black',Impact,sans-serif" font-weight="900" font-size="120" text-anchor="middle">
+    <text x="458" y="148" fill="#4a1d9e">ZQSD</text>
+    <text x="455" y="145" fill="#8b45f0">ZQSD</text>
+    <text x="450" y="140" fill="#ffffff" stroke="#4a1d9e" stroke-width="3" paint-order="stroke">ZQSD</text>
+  </g>
+  <text x="450" y="192" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-weight="700" font-size="30" letter-spacing="6" fill="#a66bff">MACRO STRAFE</text>
+  <text x="450" y="224" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="15" letter-spacing="2" fill="#8f86a6">FiveM  •  Strafe automatique  •  Windows</text>
+</svg>
